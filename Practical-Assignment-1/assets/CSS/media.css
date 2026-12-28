@@ -188,6 +188,9 @@ xsm = <= 576px
     .disappear {
         display: block;
     }
+    .mobile-menu{
+        display: none;
+    }
 
 }
 

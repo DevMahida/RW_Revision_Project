@@ -513,3 +513,29 @@ main {
     color: var(--text-white);
     background-color: var(--bg-black);
 }
+
+/* ###############################################
+                    mobile menu
+############################################### */
+
+.mobile-menu{
+    position: sticky;
+    width: 100%;
+    bottom: 0;
+    padding-bottom: 30px;
+    /* height: 70px; */
+    background-color: #222222;
+}
+
+.mobile-menu-card{
+    color: var(--text-white);
+    text-align: center;
+}
+
+.mobile-menu-card span i{
+    font-size: x-large;
+}
+
+.mobile-menu-card p{
+    font-size: 14px;
+}
