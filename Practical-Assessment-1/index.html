@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Crispee Bites</title>
+    <link rel="icon" href="./assets/Images/icon.png">
+
+    <!-- remix icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- public sans fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- index.css -->
+    <link rel="stylesheet" href="./assets/CSS/index.css">
+
+    <!-- Media Query -->
+    <link rel="stylesheet" href="./assets/CSS/media.css">
+
+
+</head>
+
+<body>
+    <header>
+
+        <!-- main header -->
+        <section class="main-header">
+
+            <!-- menu -->
+            <div class="appear" style="font-size: larger;">
+                <i class="ri-menu-line"></i>
+            </div>
+
+            <!-- logo -->
+            <div class="logo">
+                <img src="./assets/Images/crispee_bites_logo.png" alt="crispee logo" style="max-width: 110px;">
+                <a class="overlay" href="./index.html"></a>
+            </div>
+
+            <!-- search -->
+            <form class="search-form disappear" method="get">
+                <div class="search-wrapper">
+
+                    <!-- category list -->
+                    <div class="category-select search-border">
+                        <select style="max-width: 100%;" name="category" id="category-select">
+                            <option value="all">All categories</option>
+                            <option value="healthy-delights">Healthy Delights</option>
+                            <option value="maharashtrian-delights">Maharashtrin Delights</option>
+                            <option value="premium-namkeen">Premium Namkeen</option>
+                            <option value="uncategorized">Uncategorized</option>
+                        </select>
+                    </div>
+
+                    <!-- search box -->
+                    <div class="search-box search-border">
+                        <input type="seach" name="search" id="search" placeholder="Search for....">
+                    </div>
+
+                    <!-- search icon -->
+                    <button type="submit" class="search-icon-wrapper search-border" onclick="console.log('click')">
+                        <div class="search-icon">
+                            <i class="ri-search-line"></i>
+                        </div>
+                    </button>
+                </div>
+
+            </form>
+
+            <!-- utils -->
+            <div class="d-flex gap-30">
+                <div class="util-border disappear">
+                    <i class="util-icon ri-user-line"></i>
+                </div>
+                <div class="util-border disappear">
+                    <i class="util-icon ri-star-line"></i>
+                </div>
+                <div>
+                    <i class="util-icon ri-shopping-bag-line"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- nav header -->
+        <section class="nav-header disappear">
+            <div class="container">
+                <ul class="d-flex gap-30 nav-list">
+                    <li>Home</li>
+                    <li>About us</li>
+                    <li>Products</li>
+                    <li>Corporate Orders</li>
+                    <li>Savoring Traditions</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- breadcumb banner -->
+        <section class="breadcumb-banner">
+            <div class="container">
+                <p>Home <i class="ri-arrow-right-s-line"></i></p>
+            </div>
+        </section>
+
+        <!-- sorting section -->
+        <section style="padding: 15px;">
+            <div class="container d-flex justify-between align-center">
+
+                <!-- sorting and layouts -->
+                <div class="d-flex gap-30 align-center">
+                    <!-- sort select -->
+                    <div>
+                        <select name="sort_select" id="sort_select">
+                            <option value="-1">Defualt Sorting</option>
+                            <option value="popularity">Sort by Popularity</option>
+                            <option value="latest">Sort by Latest</option>
+                            <option value="LtoH">Sort by: Low to High</option>
+                            <option value="HtoL">Sort by: High to Low</option>
+                        </select>
+                    </div>
+
+                    <!-- grid layout  -->
+                    <div>
+                        <ul class="grid-layout">
+                            <li>
+                                <i style="font-size: larger; cursor: pointer;" class="ri-layout-grid-line"></i>
+                            </li>
+                            <li>|</li>
+                            <li class="class-selected">
+                                <i style="font-size: larger; cursor: pointer;" class="ri-grid-line"></i>
+                            </li>
+                            <li>|</li>
+                            <li>
+                                <i style="font-size: larger; cursor: pointer;" class="ri-list-unordered"></i>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- shows -->
+                <div class="d-flex align-center" style="gap: 10px;">
+                    <div>
+                        <span>Show</span>
+                    </div>
+                    <div>
+                        <select name="show" id="show">
+                            <option value="12">12</option>
+                            <option value="24">24</option>
+                            <option value="36">36</option>
+                            <option value="all">all</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- cards -->
+        <section>
+            <div class="container d-flex">
+                <!-- Bajra Papdi -->
+                <div class=" col-lg-3 col-6">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/bajra-papdi-300x225.jpeg" alt="bajra papdi" width="100%">
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Bajra Papdi</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹200 - ₹570</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span>250 GMS</span>
+                                <span>400 GMS</span>
+                                <span>800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coco Chrunchies -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Choco-Crunchies.jpeg" alt="Choco-Crunchies" width="100%">
+
+                            <div class="d-flex out-of-stack" style="gap: 5px;">
+                                <span><i class="ri-error-warning-line"></i></span>
+                                <span>OUT OF STOCK</span>
+                            </div>
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Choco Crunchies</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹200 - ₹560</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms ">
+                                <span class="product-card-grms-span">200 GMS</span>
+                                <span class="product-card-grms-span">250 GMS</span>
+                                <span class="product-card-grms-span">500 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Methi Papdi -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Methi-Papdi.jpeg" alt="Methi-Papdi" width="100%">
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Methi Papdi</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹180 - ₹510</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span>250 GMS</span>
+                                <span>400 GMS</span>
+                                <span>800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Party Peanuts -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Party-Peanuts.png" alt="Party-Peanuts" width="100%">
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Party Peanuts</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹215 - ₹650</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span>250 GMS</span>
+                                <span>400 GMS</span>
+                                <span>800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dahi Papdi -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Dahi-Papdi.jpg" alt="Dahi-Papdi" width="100%">
+
+                            <div class="d-flex out-of-stack" style="gap: 5px;">
+                                <span><i class="ri-error-warning-line"></i></span>
+                                <span>OUT OF STOCK</span>
+                            </div>
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Dahi Papdi</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹190 - ₹605</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span class="product-card-grms-span">250 GMS</span>
+                                <span class="product-card-grms-span">400 GMS</span>
+                                <span class="product-card-grms-span">800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nachani papdi -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Nachani-papdi.jpeg" alt="Nachani-papdi" width="100%">
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Nachani Papdi</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹200 - ₹570</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span>250 GMS</span>
+                                <span>400 GMS</span>
+                                <span>800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jowar Papdi -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Jowar-papdi.jpeg" alt="Jowar-Papdi" width="100%">
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Jowar Papdi</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹200 - ₹570</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms">
+                                <span>250 GMS</span>
+                                <span>400 GMS</span>
+                                <span>800 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shev-Tikhat -->
+                <div class="col-6 col-lg-3">
+                    <div class="product-card">
+                        <!-- img -->
+                        <div class="product-card-img">
+                            <img src="./assets/Images/Products/Shev-Tikhat.jpg" alt="Shev-Tikhat" width="100%">
+
+                            <div class="d-flex out-of-stack" style="gap: 5px;">
+                                <span><i class="ri-error-warning-line"></i></span>
+                                <span>OUT OF STOCK</span>
+                            </div>
+                        </div>
+
+                        <!-- info -->
+                        <div style="text-align: center;">
+                            <!-- title -->
+                            <p class="product-card-title">Shev Tikhat</p>
+
+                            <!-- money -->
+                            <p class="product-card-price">₹150 - ₹300</p>
+
+                            <!-- grms -->
+                            <div class="product-card-grms ">
+                                <span class="product-card-grms-span">200 GMS</span>
+                                <span class="product-card-grms-span">300 GMS</span>
+                                <span class="product-card-grms-span">500 GMS</span>
+                            </div>
+                        </div>
+
+                        <!-- select option -->
+                        <div class="product-card-btn" style="text-align: center;">
+                            <button>SELECT OPTIONS</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- bulk notice -->
+        <section>
+            <div class="container d-flex bulk-banner">
+
+                <!-- order bulk -->
+                <div class="col-md-6 col-12">
+                    <div class="order-card" style="text-align: center;">
+                        <p style="font-size: larger;">We accept Bulk Booking On All Our Products</p>
+                        <button>ORDER NOW</button>
+                    </div>
+                </div>
+
+                <!-- questions -->
+                <div class="col-md-6 col-12">
+                    <div class="question-card">
+                        <p>Questions? Speak with our team!</p>
+                        <p>Chat with us on Whatsapp +91-9820279040</p>
+                        <p>Write to us <span class="mail">info@crispibites.com</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- footer 1 -->
+        <Section class="footer-1">
+            <div class="container">
+                <p>Need assistance? Reach out to our friendly team on <strong>+91-9820279040</strong></p>
+            </div>
+        </Section>
+
+        <!-- main footer -->
+        <section class="main-footer">
+            <div class="container d-flex">
+                <!--logo & social links  -->
+                <div class="col-md-3 col-5">
+                    <div>
+                        <!-- logo -->
+                        <div class="logo" style="text-align: center;">
+                            <img src="./assets/Images/crispee_bites_logo_white.png" alt="crispee bites logo white"
+                                width="80%">
+                            <a class="overlay" href="./index.html"></a>
+                        </div>
+
+                        <!-- links -->
+                        <ul class="links-wrapper">
+                            <li>
+                                <a class="links" href="./index.html" target="_blank">
+                                    <i class="ri-facebook-fill"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="links" href="./index.html" target="_blank">
+                                    <i class="ri-instagram-line"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="links" href="./index.html" target="_blank">
+                                    <i class="ri-linkedin-fill"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="links" href="./index.html" target="_blank">
+                                    <i class="ri-whatsapp-line"></i>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- quick links -->
+                <div class="col-md-3 col-12">
+                    <div style="color: white;">
+                        <h3 style="margin-bottom: 40px;">Quick Links</h3>
+
+                        <ul class="quick">
+                            <li><a class="link" href="">About Us</a></li>
+                            <li><a class="link" href="">Shop Now</a></li>
+                            <li><a class="link" href="">Bulk Order</a></li>
+                            <li><a class="link" href="">Savoring Traditions</a></li>
+                            <li><a class="link" href="">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- support -->
+                <div class="col-md-3 col-12">
+                    <div style="color: white;">
+                        <h3 style="margin-bottom: 40px;">Support</h3>
+
+                        <ul class="quick">
+                            <li><a class="link" href="">My Account</a></li>
+                            <li><a class="link" href="">Terms and Conditions</a></li>
+                            <li><a class="link" href="">Privacy Policy</a></li>
+                            <li><a class="link" href="">Cancellation & Refund Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- contact us -->
+                <div class="col-md-3 col-12">
+                    <div style="color: white;">
+                        <h3 style="margin-bottom: 40px;">Contact Us</h3>
+
+                        <ul class="quick">
+                            <li>
+                                <h4 class="link">Shree Radha Foods</h4>
+                            </li>
+                            <li>
+                                <p class="link">408, Puranik Capitol, Kasarwadavli, GB Road, Thane – 400615. India.</p>
+                            </li>
+                            <li>
+                                <p class="link">FSSAI License No: 11523014000349</p>
+                            </li>
+                        </ul>
+
+                        <ul class="quick">
+                            <li class="contact-link">
+                                <i style="font-size: x-large;" class="ri-whatsapp-fill"></i>
+                                <span>+91-9820279040</span>
+                            </li>
+                            <li class="contact-link">
+                                <i style="font-size: x-large;" class="ri-mail-fill"></i>
+                                <span> info@crispeebites.com</span>
+                            </li>
+                            <li class="contact-link">
+                                <i style="font-size: x-large;" class="ri-global-fill"></i>
+                                <span>www.crispeebites.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- footer-2 -->
+        <section class="footer-2">
+            <div class="container">
+                <p>Copyright © 2023 <strong>Crispee Bites</strong>. All rights reserved by <strong>Shree Radha
+                        Foods</strong>.</p>
+            </div>
+        </section>
+
+    </footer>
+
+    <section>
+        <div class="container"></div>
+    </section>
+</body>
+
+</html>
